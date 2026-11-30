@@ -10,6 +10,6 @@ module.exports = {
     developerPage: "https://play.google.com/store/apps/dev?id=6497481824038903914",
     sourceRepo: "https://github.com/liliumapps/TesselPass",
     // Until Tessel Pass is on Google Play, its buttons say "Coming soon" and link nowhere.
-    released: false,
+    released: true,
   },
 }
