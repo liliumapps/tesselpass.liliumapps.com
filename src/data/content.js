@@ -109,6 +109,7 @@ const faq = [
 // Short facts for llms.txt.
 const facts = [
   "On Google Play (https://play.google.com/store/apps/details?id=com.liliumapps.tesselpass); free core app with an optional separate offline Pro unlocker app, no ads, and no in-app purchases",
+  "In early access: still young and may change between releases; keep a backup of your vault",
   "Open source under GNU GPL v3.0 (https://github.com/liliumapps/TesselPass)",
   "Android 11 and up, in 12 languages",
   "No internet permission in either app: works fully offline",

@@ -47,7 +47,7 @@ export default function Home() {
                 View on GitHub
               </a>
             </div>
-            <p className="hero-note">Free &amp; open source (GPL-3.0) · Android 11+ · Works with KeePass</p>
+            <p className="hero-note">Early access · Free &amp; open source (GPL-3.0) · Android 11+ · Works with KeePass</p>
           </div>
           <div className="hero-media">
             <PhoneScreen name="home" label="Tessel Pass's vault: favourites, folders, and search" eager />
